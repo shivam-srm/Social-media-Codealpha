@@ -1,0 +1,26 @@
+{
+  "name": "orbit-social",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "lucide": "^1.92.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
